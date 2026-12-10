@@ -1,0 +1,112 @@
+Owner: Blind Art
+Created: 2026-12-09T07:40:00-06:00
+Modified: 2026-12-09T07:40:00-06:00
+© 2026 Blind Art. All rights reserved.
+
+THE ADVENTURES OF JOURNEY – STORIES 1 AND 2 CHARACTER AND BACKGROUND DESIGN LIST
+
+Project: The Adventures of Journey
+Format: Funny family storybook videos for YouTube
+Visual Style: Warm hand-painted storybook illustration, like the book cover. Soft muted earthy colors (sage green, warm browns, golden yellow, deep teal), gentle shading, big expressive eyes, clean friendly faces.
+Background Format: Widescreen 16:9
+Character Format: Full-body transparent PNG
+
+Project rules:
+
+All characters match the cover art of The Adventures of Journey.
+Journey always wears her sage-green dress and her small brown leather bag unless the story says she changed clothes.
+Bear is a dog who looks like a fluffy golden-brown teddy bear cub. He is never drawn as a real bear.
+Keep every character's face, hair, eye color and clothing the same in every picture.
+
+==================================================
+SECTION 1 – CHARACTER DESIGNS
+
+1. JOURNEY
+   Filename: Journey_Character_Journey.png
+
+Journey is a little girl, the star of every story.
+Long, wavy golden-blonde hair.
+Big blue eyes.
+Soft sage-green dress with puffy long sleeves, buttons at the collar, and a stitched pattern along the hem.
+Small brown leather bag worn across her body.
+Personality: playful, sweet, dramatic, brave, always making a plan.
+Voice: young girl, bright and expressive.
+
+2. MOM (ABBY)
+   Filename: Journey_Character_Mom.png
+
+Abby is Journey's mom, a grown woman.
+Long, straight dark brown hair.
+Blue eyes.
+Brown hooded cloak over a gray dress with a brown belt.
+Personality: patient, loving, tired but funny, the one with the rules.
+Voice: adult woman, warm and calm.
+
+3. DAD (MARK)
+   Filename: Journey_Character_Dad.png
+
+Mark is Journey's dad, a grown man.
+Messy dark-blond hair.
+Blue eyes and light stubble.
+Long black coat over a brown buttoned vest, cream shirt, brown belt and brown pants.
+Personality: playful, fun, loves snacks, video games and pranks.
+Voice: adult man, friendly and joking.
+
+4. BEAR
+   Filename: Journey_Character_Bear.png
+
+Bear is Journey's dog.
+Fluffy golden-brown fur, round ears and big dark eyes. Looks like a teddy bear cub.
+Collar with a round green-and-gold charm.
+Walks on four legs like a dog.
+Personality: loyal, sleepy, always part of the adventures.
+Voice: none. Bear only barks.
+
+5. WHISKERS
+   Filename: Journey_Character_Whiskers.png
+
+Whiskers is the neighbor's cat, a real cat on four legs.
+Gray tabby fur with darker stripes, white paws and a white chest.
+Green eyes.
+Personality: unimpressed, acts like he owns the place.
+Voice: none. Whiskers only meows.
+
+==================================================
+SECTION 2 – BACKGROUND DESIGNS
+
+All backgrounds:
+
+- Same warm hand-painted storybook style as the cover.
+- Soft muted earthy colors with warm light.
+- No characters.
+- Widescreen 16:9.
+- Open center space for the characters.
+
+1. STORYBOOK TITLE
+   Filename: Journey_Background_StorybookTitle.png
+
+The book cover of The Adventures of Journey.
+
+2. FRONT PORCH
+   Filename: Journey_Background_FrontPorch.png
+
+The front porch of a cozy family house on a warm sunny afternoon. Wooden steps, porch railing, flower pots, and a grassy front yard.
+
+3. BACKYARD
+   Filename: Journey_Background_Backyard.png
+
+A sunny family backyard with a wooden swing set, tall overgrown weeds that look like jungle vines, a fence and a big tree.
+
+4. LIVING ROOM
+   Filename: Journey_Background_LivingRoom.png
+
+A cozy family living room with a big comfy couch with blankets, a TV, a coffee table, a lamp, toys on the rug, and a hallway to the bedrooms.
+
+==================================================
+SECTION 3 – GLOBAL ANIMATION AND DESIGN RULES
+
+1. Every picture matches the warm storybook style of the cover.
+2. Keep every character's face, hair, eye color and clothing the same in every picture.
+3. People have natural human proportions. Journey and Olivia are small children.
+4. Bear always looks like a fluffy teddy bear cub but acts like a dog.
+5. Funny moments stay gentle and safe for families.

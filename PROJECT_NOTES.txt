@@ -1,0 +1,21 @@
+Owner: Blind Art
+Created: 2026-12-09T08:00:00-06:00
+© 2026 Blind Art. All rights reserved.
+
+THE ADVENTURES OF JOURNEY – PROJECT NOTES
+
+2026-12-04  Repo set up as public on purpose. Held the old storybook and character sheet.
+2026-12-09  New storybook (23 stories, created 2026-12-09 05:42 CST) added to builds/other.
+            Character sheet updated: Olivia, Lily, Whiskers and five small parts added,
+            age and Sophie questions noted. Old sheet and old storybook moved to archives.
+            Design list written for Book Animator (13 characters, 22 backgrounds).
+            23 Book Animator scripts written from the book, keeping the book's words.
+            Each script was checked with Book Animator's own reader: every speaker matches
+            a character and every scene finds its background.
+
+Open questions
+- Journey's age (sheet says 4 to 5, stories read like 6 to 7).
+- Is "Sophia" in the Lost Tooth story meant to be Sophie?
+- Story order: One-Inch Problem comes after Theme Park Meltdown.
+- No "Babysitter 1.0" story.
+- Looks for Olivia, Lily, Whiskers and the small parts are suggestions.

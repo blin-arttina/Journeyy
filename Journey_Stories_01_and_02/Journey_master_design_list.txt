@@ -1,0 +1,310 @@
+Owner: Blind Art
+Created: 2026-12-09T07:00:00-06:00
+Modified: 2026-12-09T07:00:00-06:00
+© 2026 Blind Art. All rights reserved.
+
+THE ADVENTURES OF JOURNEY – MASTER CHARACTER AND BACKGROUND DESIGN LIST
+
+Project: The Adventures of Journey
+Format: Funny family storybook videos for YouTube
+Visual Style: Warm hand-painted storybook illustration, like the book cover. Soft muted earthy colors (sage green, warm browns, golden yellow, deep teal), gentle shading, big expressive eyes, clean friendly faces.
+Background Format: Widescreen 16:9
+Character Format: Full-body transparent PNG
+
+Project rules:
+
+All characters match the cover art of The Adventures of Journey.
+Journey always wears her sage-green dress and her small brown leather bag unless the story says she changed clothes.
+Bear is a dog who looks like a fluffy golden-brown teddy bear cub. He is never drawn as a real bear.
+Keep every character's face, hair, eye color and clothing the same in every picture.
+
+==================================================
+SECTION 1 – CHARACTER DESIGNS
+
+1. JOURNEY
+   Filename: Journey_Character_Journey.png
+
+Journey is a little girl, the star of every story.
+Long, wavy golden-blonde hair.
+Big blue eyes.
+Soft sage-green dress with puffy long sleeves, buttons at the collar, and a stitched pattern along the hem.
+Small brown leather bag worn across her body.
+Personality: playful, sweet, dramatic, brave, always making a plan.
+Voice: young girl, bright and expressive.
+
+2. MOM (ABBY)
+   Filename: Journey_Character_Mom.png
+
+Abby is Journey's mom, a grown woman.
+Long, straight dark brown hair.
+Blue eyes.
+Brown hooded cloak over a gray dress with a brown belt.
+Personality: patient, loving, tired but funny, the one with the rules.
+Voice: adult woman, warm and calm.
+
+3. DAD (MARK)
+   Filename: Journey_Character_Dad.png
+
+Mark is Journey's dad, a grown man.
+Messy dark-blond hair.
+Blue eyes and light stubble.
+Long black coat over a brown buttoned vest, cream shirt, brown belt and brown pants.
+Personality: playful, fun, loves snacks, video games and pranks.
+Voice: adult man, friendly and joking.
+
+4. BEAR
+   Filename: Journey_Character_Bear.png
+
+Bear is Journey's dog.
+Fluffy golden-brown fur, round ears and big dark eyes. Looks like a teddy bear cub.
+Collar with a round green-and-gold charm.
+Walks on four legs like a dog.
+Personality: loyal, sleepy, always part of the adventures.
+Voice: none. Bear only barks.
+
+5. OLIVIA
+   Filename: Journey_Character_Olivia.png
+
+Olivia is Journey's best friend, a little girl the same age as Journey.
+Curly auburn hair in two puffy pigtails tied with yellow ribbons.
+Warm brown eyes and freckles.
+Mustard-yellow dress with a little white collar and brown shoes.
+Personality: sensible, calm, giggly, always going along with Journey's plans.
+Voice: young girl, sweet and sensible.
+
+6. LILY
+   Filename: Journey_Character_Lily.png
+
+Lily is Journey's babysitter, a teenage girl.
+Shoulder-length black hair in a ponytail.
+Dark brown eyes.
+Soft teal sweater, blue jeans and white sneakers.
+Personality: patient, clever, never fooled by Journey.
+Voice: teenage girl, friendly and patient.
+
+7. WHISKERS
+   Filename: Journey_Character_Whiskers.png
+
+Whiskers is the neighbor's cat, a real cat on four legs.
+Gray tabby fur with darker stripes, white paws and a white chest.
+Green eyes.
+Personality: unimpressed, acts like he owns the place.
+Voice: none. Whiskers only meows.
+
+8. SOPHIE
+   Filename: Journey_Character_Sophie.png
+
+Sophie is a girl about 6 to 7 years old.
+Light brown to dirty blonde hair.
+Green eyes.
+Big sister energy.
+Note: Sophie is not in these stories yet.
+Voice: young girl, confident.
+
+9. TEACHER
+   Filename: Journey_Character_Teacher.png
+
+Journey's teacher, a grown woman.
+Short brown hair, round glasses, kind face.
+Cardigan sweater over a long skirt.
+Voice: adult woman, kind but tired.
+
+10. DENTIST
+   Filename: Journey_Character_Dentist.png
+
+A nice lady dentist with curly hair.
+White dentist coat over light blue scrubs.
+Voice: adult woman, cheerful.
+
+11. MAGICIAN
+   Filename: Journey_Character_Magician.png
+
+A friendly stage magician, a grown man.
+Black top hat, black cape with red lining, neat mustache.
+Voice: adult man, theatrical and friendly.
+
+12. RIDE OPERATOR
+   Filename: Journey_Character_RideOperator.png
+
+An amusement park ride worker, a young man.
+Red park uniform shirt and cap, holding a height-check sign.
+Voice: young man, polite.
+
+13. ZOMBIE
+   Filename: Journey_Character_Zombie.png
+
+A haunted house actor in a silly zombie costume, a grown man.
+Torn green shirt, messy hair, gray face paint. Goofy, not scary.
+Voice: adult man, grumbling.
+
+==================================================
+SECTION 2 – BACKGROUND DESIGNS
+
+All backgrounds:
+
+- Same warm hand-painted storybook style as the cover.
+- Soft muted earthy colors with warm light.
+- No characters.
+- Widescreen 16:9.
+- Open center space for the characters.
+
+1. STORYBOOK TITLE
+   Filename: Journey_Background_StorybookTitle.png
+
+A dark storybook page with an ornate golden frame of swirls and painted flowers, like the book cover, with a soft glowing sky in the center and open space for a title. No words and no characters.
+
+2. FRONT PORCH
+   Filename: Journey_Background_FrontPorch.png
+
+The front porch of a cozy family house on a warm sunny afternoon. Wooden steps, porch railing, flower pots, and a grassy front yard.
+
+3. BACKYARD
+   Filename: Journey_Background_Backyard.png
+
+A sunny family backyard with a wooden swing set, tall overgrown weeds that look like jungle vines, a fence and a big tree.
+
+4. LIVING ROOM
+   Filename: Journey_Background_LivingRoom.png
+
+A cozy family living room with a big comfy couch with blankets, a TV, a coffee table, a lamp, toys on the rug, and a hallway to the bedrooms.
+
+5. KITCHEN
+   Filename: Journey_Background_Kitchen.png
+
+A warm family kitchen with a stove, counters, a fridge, a table with chairs and a pantry door.
+
+6. JOURNEY'S BEDROOM
+   Filename: Journey_Background_JourneysRoom.png
+
+Journey's bedroom with a bed and fluffy pillows, stuffed animals, a toy shelf, a window and a door.
+
+7. SCHOOL BUS
+   Filename: Journey_Background_SchoolBus.png
+
+Inside a yellow school bus with rows of seats and sunny windows.
+
+8. ZOO MONKEY EXHIBIT
+   Filename: Journey_Background_ZooMonkeys.png
+
+A zoo monkey enclosure behind a glass wall, with trees, ropes, rocks and a grassy pit. Visitors' path in front.
+
+9. DENTIST OFFICE
+   Filename: Journey_Background_DentistOffice.png
+
+A bright, friendly dentist office with a big dentist chair, a lamp, a tray of tools, and tooth posters on the wall.
+
+10. OLIVIA'S BEDROOM
+   Filename: Journey_Background_OliviasRoom.png
+
+Olivia's bedroom at night with a blanket fort, sleeping bags on the floor, a bed, a closet and curtains.
+
+11. HALLOWEEN NEIGHBORHOOD
+   Filename: Journey_Background_HalloweenStreet.png
+
+A friendly neighborhood street on Halloween night with glowing jack-o'-lanterns, porch lights and decorated houses. Cozy, not scary.
+
+12. OLIVIA'S POOL
+   Filename: Journey_Background_OliviasPool.png
+
+A big backyard swimming pool on a sunny day with a lounge chair, towels and blue water.
+
+13. CHRISTMAS LIVING ROOM
+   Filename: Journey_Background_ChristmasLivingRoom.png
+
+The family living room at Christmas with a decorated tree, twinkling lights, stockings, wrapped presents and a plate of cookies.
+
+14. SNOWY YARD
+   Filename: Journey_Background_SnowyYard.png
+
+The family front yard covered in deep snow on a snow day, with a porch and snowy trees.
+
+15. AMUSEMENT PARK
+   Filename: Journey_Background_AmusementPark.png
+
+A busy, colorful amusement park with a funhouse, a splash ride, a gift shop, game booths and a big roller coaster in the distance.
+
+16. ROLLER COASTER
+   Filename: Journey_Background_RollerCoaster.png
+
+A giant roller coaster track climbing a tall hill with a loop, seen up close from the ride, with blue sky.
+
+17. HAUNTED HOUSE
+   Filename: Journey_Background_HauntedHouse.png
+
+Inside Nightmare Manor, a spooky but kid-friendly haunted house with cobwebs, dim purple lights and creaky doors.
+
+18. SCHOOL STAGE
+   Filename: Journey_Background_SchoolStage.png
+
+A school stage with red curtains, a painted forest backdrop, stage lights and rows of audience seats.
+
+19. FAMILY CAR
+   Filename: Journey_Background_FamilyCar.png
+
+Inside the family car on a road trip, seen from the back seat, with fields and cows through the windows.
+
+20. BEACH
+   Filename: Journey_Background_Beach.png
+
+A sunny beach with sand, gentle waves, a beach umbrella, towels and seagulls in the sky.
+
+21. SCHOOL GYM
+   Filename: Journey_Background_SchoolGym.png
+
+A school gym set up for a magic show, with a small stage, a table with a top hat, and rows of children's chairs.
+
+22. BATHROOM
+   Filename: Journey_Background_Bathroom.png
+
+A family bathroom with a bathtub, a sink, a mirror and a fluffy bath mat.
+
+==================================================
+SECTION 3 – GLOBAL ANIMATION AND DESIGN RULES
+
+1. Every picture matches the warm storybook style of the cover.
+2. Keep every character's face, hair, eye color and clothing the same in every picture.
+3. People have natural human proportions. Journey and Olivia are small children.
+4. Bear always looks like a fluffy teddy bear cub but acts like a dog.
+5. Funny moments stay gentle and safe for families.
+
+==================================================
+SECTION 4 – FILE LIST
+
+Characters:
+Journey_Character_Journey.png
+Journey_Character_Mom.png
+Journey_Character_Dad.png
+Journey_Character_Bear.png
+Journey_Character_Olivia.png
+Journey_Character_Lily.png
+Journey_Character_Whiskers.png
+Journey_Character_Sophie.png
+Journey_Character_Teacher.png
+Journey_Character_Dentist.png
+Journey_Character_Magician.png
+Journey_Character_RideOperator.png
+Journey_Character_Zombie.png
+
+Backgrounds:
+Journey_Background_StorybookTitle.png
+Journey_Background_FrontPorch.png
+Journey_Background_Backyard.png
+Journey_Background_LivingRoom.png
+Journey_Background_Kitchen.png
+Journey_Background_JourneysRoom.png
+Journey_Background_SchoolBus.png
+Journey_Background_ZooMonkeys.png
+Journey_Background_DentistOffice.png
+Journey_Background_OliviasRoom.png
+Journey_Background_HalloweenStreet.png
+Journey_Background_OliviasPool.png
+Journey_Background_ChristmasLivingRoom.png
+Journey_Background_SnowyYard.png
+Journey_Background_AmusementPark.png
+Journey_Background_RollerCoaster.png
+Journey_Background_HauntedHouse.png
+Journey_Background_SchoolStage.png
+Journey_Background_FamilyCar.png
+Journey_Background_Beach.png
+Journey_Background_SchoolGym.png
+Journey_Background_Bathroom.png

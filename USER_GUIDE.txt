@@ -1,0 +1,28 @@
+Owner: Blind Art
+Created: 2026-12-09T08:00:00-06:00
+© 2026 Blind Art. All rights reserved.
+
+THE ADVENTURES OF JOURNEY – USER GUIDE
+
+Making a Journey video in Book Animator
+
+1. Open Book Animator. Press "Start fresh" (this clears Smarty Cats, so save the
+   Smarty Cats library to a file first if you haven't).
+2. Section 2: load documentation/Journey_master_design_list.txt.
+3. Section 2: load the character and background pictures from assets/images.
+   Pictures named like the file list are matched on their own.
+   Pictures that don't exist yet are drawn by the app from the descriptions.
+4. Section 3: the art style comes from the design list (warm storybook, like the cover).
+5. Section 1: load one script from source/other/animator_scripts,
+   for example Journey_Story_01_Great_Backyard_Adventure.txt.
+6. Check the voices in section 4. Journey and Olivia should have young girl voices,
+   Lily a teenage girl voice, Mom and Dad adult voices.
+7. Press Start.
+8. When the characters and voices look right, press "Save library to a file" and keep
+   the file in assets/other so you can load Journey again later.
+
+Writing more stories as scripts
+
+Scene N: Title (Background name)
+Narration is a plain line.
+Journey (excited): A character's line starts with their name and a mood.
