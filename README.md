@@ -32,6 +32,7 @@ being turned into animated YouTube videos with the Book Animator app.
 | Folder | What goes in it |
 |---|---|
 | `source/other/animator_scripts/` | Book Animator scripts, one per story |
+| `source/other/stories/` | Extra Journey stories that are not in the 23-story book (added 2026-12-31 from the notepad backup) |
 | `assets/images/characters/` | Character pictures, named like `Journey_Character_Journey.png` |
 | `assets/images/backgrounds/` | Background pictures, named like `Journey_Background_Kitchen.png` |
 | `assets/video/` | Finished videos (too big for GitHub, kept on the tablet only) |
